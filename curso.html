@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Curso</title>
+<link rel="stylesheet" href="miniproyecto.css">
+</head>
+<body>
+
+<div class="contenedor1">
+
+<header>
+<h1>Curso de Programación Web</h1>
+<p>HTML5 y CSS3</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="miniproyecto.html">Inicio</a></li>
+<li><a href="biografia.html">Biografía</a></li>
+<li><a href="familia.html">Familia</a></li>
+<li><a href="estudios.html">Estudios</a></li>
+<li><a href="curso.html">Curso</a></li>
+<li><a href="album.html">Álbum</a></li>
+<li><a href="descargas.html">Descargas</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+
+<div class="contenido-central">
+
+<section>
+
+<h2>Programación Web</h2>
+
+<article>
+<h3>¿Qué es?</h3>
+<p>
+La programación web es el proceso de crear sitios web utilizando tecnologías como HTML, CSS y JavaScript.
+</p>
+</article>
+
+<article>
+<h3>HTML5</h3>
+<p>Lenguaje que se utiliza para estructurar el contenido de una página web.</p>
+</article>
+
+<article>
+<h3>CSS3</h3>
+<p>Se encarga del diseño, colores, tamaños y estilos de la página.</p>
+</article>
+
+<article>
+<h3>Importancia</h3>
+<p>
+Permite desarrollar páginas modernas, interactivas y adaptables a diferentes dispositivos.
+</p>
+</article>
+
+
+</section>
+
+<aside>
+<h3>Información adicional</h3>
+
+<div class="buscador">
+<h4>Buscar contenido</h4>
+<input type="text" id="busqueda" placeholder="Escribe aquí...">
+<button onclick="buscar()">Buscar</button>
+</div>
+
+</aside>
+
+</div>
+
+<footer>
+<p>&copy; 2026 - Programación Web</p>
+</footer>
+
+</div>
+
+<script>
+function buscar() {
+    let texto = document.getElementById("busqueda").value.toLowerCase();
+
+    if(texto.includes("biografia")){
+        window.location.href = "biografia.html";
+    } else if(texto.includes("familia")){
+        window.location.href = "familia.html";
+    } else if(texto.includes("estudios")){
+        window.location.href = "estudios.html";
+    } else if(texto.includes("curso")){
+        window.location.href = "curso.html";
+    } else {
+        alert("No se encontró");
+    }
+}
+</script>
+
+</body>
+</html>
